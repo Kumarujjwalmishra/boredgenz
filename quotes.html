@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quotes — Bored Genz</title>
+    <meta name="description" content="Curated quotes from Indian thinkers, poets, proverbs, and Upanishadic wisdom on Bored Genz.">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23A63D2F'/%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='%23E8A317' stroke-width='2.5'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Georgia,serif' font-size='26' font-weight='bold' fill='%23FFF8EC'%3EBG%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Lora:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div class="madhubani-ribbon" aria-hidden="true"></div>
+
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+            <a href="./index.html" class="brand" aria-label="Bored Genz Home">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 32 32" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <path d="M5 16c4-6 10-7 16-2 3-2 5-3 6-2-1 2-1 4 0 8-1 1-3 0-6-2-6 5-12 4-16-2z" fill="#E8A317" stroke="#FFF8EC"/>
+                        <circle cx="10.5" cy="15.5" r="1.2" fill="#2B1B12" stroke="none"/>
+                    </svg>
+                </span>
+                <span class="brand-text">
+                    <span class="brand-name">Bored Genz</span>
+                    <span class="brand-tag">From the Heart of India</span>
+                </span>
+            </a>
+
+            <nav class="main-nav" aria-label="Primary navigation">
+                <a href="./index.html">Home</a>
+                <a href="./qa.html">Q&amp;A</a>
+                <a href="./stories.html">Stories</a>
+                <a href="./health.html">Health</a>
+                <a href="./explore-india.html">Explore India</a>
+                <a href="./quotes.html" aria-current="page">Quotes</a>
+                <a href="./about.html">About</a>
+                <a href="./contact.html">Contact</a>
+            </nav>
+
+            <button class="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav" id="menu-toggle">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+
+        <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+            <a href="./index.html">Home</a>
+            <a href="./qa.html">Q&amp;A</a>
+            <a href="./stories.html">Stories</a>
+            <a href="./health.html">Health</a>
+            <a href="./explore-india.html">Explore India</a>
+            <a href="./quotes.html" aria-current="page">Quotes</a>
+            <a href="./about.html">About</a>
+            <a href="./contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="page-hero">
+            <div class="container">
+                <div class="page-hero-inner">
+                    <p class="section-kicker">Commonplace Book</p>
+                    <h1>Words worth keeping close</h1>
+                    <p>Lines from Indian poets, folk proverbs, and quiet philosophers to pause with whenever the day feels rushed.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="filter-bar" data-filter-group=".quote-grid-card" role="tablist" aria-label="Filter quotes by theme">
+                    <button type="button" class="filter-btn is-active" data-category="all" role="tab" aria-selected="true">All Quotes</button>
+                    <button type="button" class="filter-btn" data-category="wisdom" role="tab" aria-selected="false">Wisdom</button>
+                    <button type="button" class="filter-btn" data-category="rivers" role="tab" aria-selected="false">Nature &amp; Rivers</button>
+                    <button type="button" class="filter-btn" data-category="poetry" role="tab" aria-selected="false">Mithila &amp; Poetry</button>
+                    <button type="button" class="filter-btn" data-category="mindfulness" role="tab" aria-selected="false">Mindfulness</button>
+                </div>
+
+                <div class="card-grid-3">
+                    <article class="quote-grid-card" data-category="rivers">
+                        <span class="pill pill-indigo">Nature &amp; Rivers</span>
+                        <blockquote>&ldquo;A river does not rush to prove its depth; it nourishes every village along its banks simply by flowing.&rdquo;</blockquote>
+                        <div class="quote-grid-footer">
+                            <span class="quote-author-name">&mdash; Mithila Folk Proverb</span>
+                            <button type="button" class="copy-quote-btn">Copy</button>
+                        </div>
+                    </article>
+
+                    <article class="quote-grid-card" data-category="wisdom">
+                        <span class="pill pill-terracotta">Wisdom</span>
+                        <blockquote>&ldquo;Let noble thoughts come to us from every direction &mdash; yet keep your feet rooted in your own soil.&rdquo;</blockquote>
+                        <div class="quote-grid-footer">
+                            <span class="quote-author-name">&mdash; Inspired by Rigveda 1.89.1</span>
+                            <button type="button" class="copy-quote-btn">Copy</button>
+                        </div>
+                    </article>
+
+                    <article class="quote-grid-card" data-category="mindfulness">
+                        <span class="pill pill-leaf">Mindfulness</span>
+                        <blockquote>&ldquo;When the morning begins in quietness, the rest of the day remembers how to breathe.&rdquo;</blockquote>
+                        <div class="quote-grid-footer">
+                            <span class="quote-author-name">&mdash; Ayurvedic Dinacharya Note</span>
+                            <button type="button" class="copy-quote-btn">Copy</button>
+                        </div>
+                    </article>
+
+                    <article class="quote-grid-card" data-category="poetry">
+                        <span class="pill pill-turmeric">Mithila &amp; Poetry</span>
+                        <blockquote>&ldquo;Where love and language meet, even the briefest spring song outlives dynasties.&rdquo;</blockquote>
+                        <div class="quote-grid-footer">
+                            <span class="quote-author-name">&mdash; Reflection on Vidyapati</span>
+                            <button type="button" class="copy-quote-btn">Copy</button>
+                        </div>
+                    </article>
+
+                    <article class="quote-grid-card" data-category="wisdom">
+                        <span class="pill pill-terracotta">Wisdom</span>
+                        <blockquote>&ldquo;Arise, awake, and stop not until the goal is reached.&rdquo;</blockquote>
+                        <div class="quote-grid-footer">
+                            <span class="quote-author-name">&mdash; Swami Vivekananda</span>
+                            <button type="button" class="copy-quote-btn">Copy</button>
+                        </div>
+                    </article>
+
+                    <article class="quote-grid-card" data-category="mindfulness">
+                        <span class="pill pill-leaf">Mindfulness</span>
+                        <blockquote>&ldquo;Do not wait for grand occasions to be kind; a courtyard lamp warms the whole threshold.&rdquo;</blockquote>
+                        <div class="quote-grid-footer">
+                            <span class="quote-author-name">&mdash; Bored Genz Notebook</span>
+                            <button type="button" class="copy-quote-btn">Copy</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="madhubani-ribbon" aria-hidden="true"></div>
+        <div class="container footer-inner">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="./index.html" class="brand">
+                        <span class="brand-mark" aria-hidden="true">
+                            <svg viewBox="0 0 32 32" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8">
+                                <path d="M5 16c4-6 10-7 16-2 3-2 5-3 6-2-1 2-1 4 0 8-1 1-3 0-6-2-6 5-12 4-16-2z" fill="#E8A317" stroke="#FFF8EC"/>
+                                <circle cx="10.5" cy="15.5" r="1.2" fill="#2B1B12" stroke="none"/>
+                            </svg>
+                        </span>
+                        <span class="brand-text">
+                            <span class="brand-name">Bored Genz</span>
+                            <span class="brand-tag">Stories &middot; Wisdom &middot; Culture</span>
+                        </span>
+                    </a>
+                    <p class="footer-tagline">&ldquo;When curiosity slows down, culture speaks.&rdquo; &mdash; Exploring timeless Indian roots for a thoughtful generation.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-quick-links">
+                        <li><a href="./index.html">Home</a></li>
+                        <li><a href="./qa.html">Q&amp;A</a></li>
+                        <li><a href="./stories.html">Stories</a></li>
+                        <li><a href="./health.html">Health</a></li>
+                        <li><a href="./explore-india.html">Explore India</a></li>
+                        <li><a href="./quotes.html">Quotes</a></li>
+                        <li><a href="./about.html">About</a></li>
+                        <li><a href="./contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Social</h3>
+                    <ul>
+                        <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                        <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                        <li><a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li><a href="mailto:namaste@boredgenz.com">namaste@boredgenz.com</a></li>
+                        <li><a href="./contact.html">Write a letter &rarr;</a></li>
+                        <li><a href="#top">Back to top &uarr;</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bored Genz. All rights reserved.</p>
+                <p class="footer-love">Made with love in India by an Indian</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
